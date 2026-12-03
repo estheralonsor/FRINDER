@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/2SMRB-jrubfer755/FRINDER/blob/f2fef553e38a883e60a25f121a5434f07b5492bb/FRINDER_LOGO.png" />
+<img width="1200" height="475" alt="GHBanner" src="./FRINDER_LOGO.png" />
 </div>
 Frinder
 
