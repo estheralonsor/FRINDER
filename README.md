@@ -3,7 +3,7 @@
 </div>
 Frinder
 
-Frinder es una aplicación pensada para conectar personas de forma sencilla, humana y natural. Nace con la idea de facilitar el encuentro entre personas afines, reduciendo la fricción típica de otras plataformas y poniendo el foco en la experiencia real del usuario.
+Frinder es una aplicación pensada para conectar personas de forma sencilla, humana y natural. Nace con la idea de facilitar el encuentro entre personas afines poniendo el foco en la experiencia real del usuario.
 
 La app apuesta por la cercanía, la autenticidad y la utilidad práctica: encontrar a las personas adecuadas en el momento adecuado, sin complicaciones innecesarias.
 
@@ -15,7 +15,10 @@ No se trata solo de hacer match, sino de crear conexiones que tengan sentido.
 
 Filosofía del producto
 
-• Simplicidad antes que saturación de funciones • Experiencias reales por encima de métricas vacías • Respeto por el tiempo y la privacidad del usuario • Diseño limpio, moderno y centrado en personas
+• Simplicidad antes que saturación de funciones 
+• Experiencias reales por encima de métricas vacías 
+• Respeto por el tiempo y la privacidad del usuario 
+• Diseño limpio, moderno y centrado en personas
 
 ¿Para quién es Frinder?
 
@@ -23,7 +26,10 @@ Frinder está pensada para personas que quieren conocer gente nueva sin sentirse
 
 Principales características
 
-• Descubrimiento de personas de forma intuitiva • Perfiles claros y directos • Experiencia rápida y sin fricción • Enfoque en afinidad real y no solo en apariencia
+• Descubrimiento de personas de forma intuitiva 
+• Perfiles claros y directos 
+• Experiencia rápida y sin fricción 
+• Enfoque en afinidad real y no solo en apariencia
 
 Visión
 
